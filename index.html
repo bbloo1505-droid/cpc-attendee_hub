@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CPC Stations Challenge Event Hub with quick access to forms, timetable, and guidelines."
+    />
+    <title>CPC Stations Challenge | Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hub-card">
+        <header class="hub-header">
+          <img
+            class="hub-logo"
+            src="./assets/cpc-logo.png"
+            alt="CPC Stations Challenge logo"
+          />
+          <p class="brand-kicker">2026</p>
+          <p class="hub-subtitle">
+            Everything participants need in one place.
+          </p>
+        </header>
+
+        <nav class="quick-links" aria-label="Event quick links">
+          <a class="quick-link" data-link-key="nomination" href="#">
+            <span class="quick-link-icon" aria-hidden="true">✍</span>
+            <span class="quick-link-text">Nomination Form</span>
+            <span class="quick-link-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="quick-link" data-link-key="timetable" href="#">
+            <span class="quick-link-icon" aria-hidden="true">🗓</span>
+            <span class="quick-link-text">Event Timetable</span>
+            <span class="quick-link-arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="quick-link" data-link-key="guidelines" href="#">
+            <span class="quick-link-icon" aria-hidden="true">📄</span>
+            <span class="quick-link-text">Event Guidelines</span>
+            <span class="quick-link-arrow" aria-hidden="true">↗</span>
+          </a>
+        </nav>
+
+        <section class="qr-section" aria-labelledby="qr-title">
+          <p id="qr-title" class="qr-label">Scan to access the nominations form</p>
+          <figure class="qr-card">
+            <img
+              src="./assets/cpc-qr-code.png"
+              alt="CPC Stations Challenge event QR code"
+            />
+          </figure>
+        </section>
+
+        <footer class="hub-footer">
+          <p>
+            Link destinations are ready to update as soon as your final URLs are
+            available.
+          </p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
