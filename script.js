@@ -1,5 +1,5 @@
 const EVENT_LINKS = {
-  nomination: "#",
+  nomination: "https://cpc-nomination-hub.vercel.app/",
   timetable: "#",
   guidelines: "#",
 };
